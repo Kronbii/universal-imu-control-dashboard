@@ -45,6 +45,8 @@ jobs:
   bridge:
     name: SDK + bridge (C++)
     runs-on: ubuntu-latest
+    env:
+      CXXFLAGS: -include cstdint # GCC 15 and the SDK; see scripts/setup.sh
     steps:
       - uses: actions/checkout@v4
         with:

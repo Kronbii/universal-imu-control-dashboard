@@ -12,6 +12,10 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 SDK="$ROOT/sdk"
 JOBS="$(nproc 2>/dev/null || echo 4)"
 
+# GCC 15 no longer pulls <cstdint> in through other headers, and the SDK's bundled
+# yaml-cpp relies on that. Older compilers don't mind the extra include.
+export CXXFLAGS="${CXXFLAGS:-} -include cstdint"
+
 say() { printf '\n\033[1m== %s\033[0m\n' "$*"; }
 
 say "Inertial Sense SDK 2.7.1 (sdk/ submodule)"
