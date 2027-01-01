@@ -249,3 +249,5 @@ SDK and bridge. Every push to
 
 The dashboard's look follows [ramikronbi.com](https://ramikronbi.com). MIT licensed; the Inertial Sense SDK is MIT
 under its own copyright.
+
+Built by Rami Kronbi, engineer in Beirut — [ramikronbi.com](https://ramikronbi.com)
